@@ -1,0 +1,157 @@
+{
+  "title": "叠合板材料进场验收表",
+  "groups": [
+    {
+      "name": "基本信息",
+      "fields": [
+        {
+          "label": "抽查项目/标段",
+          "key": "project_section",
+          "type": "input",
+          "required": false
+        },
+        {
+          "label": "抽查人员",
+          "key": "inspector",
+          "type": "input",
+          "required": false
+        },
+        {
+          "label": "检查时间",
+          "key": "check_date",
+          "type": "date",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "检查项目记录",
+      "fields": [
+        {
+          "label": "品牌检查（生产厂家与合同约定是否一致）",
+          "key": "brand_check",
+          "type": "switch",
+          "required": false
+        },
+        {
+          "label": "质量证明文件检查",
+          "key": "quality_doc_check",
+          "type": "switch",
+          "required": false
+        },
+        {
+          "label": "外观检查（露筋、蜂窝、孔洞等）",
+          "key": "appearance_check_structure",
+          "type": "switch",
+          "required": false
+        },
+        {
+          "label": "外观检查（构件标识标记）",
+          "key": "appearance_check_marking",
+          "type": "switch",
+          "required": false
+        },
+        {
+          "label": "外观检查（预埋件、预留孔、预留钢筋）",
+          "key": "appearance_check_embedded",
+          "type": "switch",
+          "required": false
+        },
+        {
+          "label": "检查结论",
+          "key": "check_conclusion",
+          "type": "switch",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "平行检验数据",
+      "fields": [
+        {
+          "label": "构件编号",
+          "key": "component_id",
+          "type": "input",
+          "required": false
+        },
+        {
+          "label": "长度实测 (mm)",
+          "key": "length_meas",
+          "type": "input",
+          "required": false
+        },
+        {
+          "label": "宽度实测 (mm)",
+          "key": "width_meas",
+          "type": "input",
+          "required": false
+        },
+        {
+          "label": "厚度实测 (mm)",
+          "key": "thickness_meas",
+          "type": "input",
+          "required": false
+        },
+        {
+          "label": "线盒位置实测 (mm)",
+          "key": "box_position_meas",
+          "type": "input",
+          "required": false
+        },
+        {
+          "label": "翘曲实测 (mm)",
+          "key": "warp_meas",
+          "type": "input",
+          "required": false
+        },
+        {
+          "label": "钢筋外露长度实测 (mm)",
+          "key": "rebar_length_meas",
+          "type": "input",
+          "required": false
+        },
+        {
+          "label": "混凝土强度测量值",
+          "key": "concrete_strength_meas",
+          "type": "input",
+          "required": false
+        },
+        {
+          "label": "测量结论",
+          "key": "measure_conclusion",
+          "type": "switch",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "验收签字",
+      "fields": [
+        {
+          "label": "验收结论",
+          "key": "acceptance_conclusion",
+          "type": "textarea",
+          "required": false
+        },
+        {
+          "label": "建设单位",
+          "key": "construction_unit",
+          "type": "input",
+          "required": false
+        },
+        {
+          "label": "监理单位",
+          "key": "supervision_unit",
+          "type": "input",
+          "required": false
+        },
+        {
+          "label": "施工单位",
+          "key": "contractor_unit",
+          "type": "input",
+          "required": false
+        }
+      ]
+    }
+  ]
+}
